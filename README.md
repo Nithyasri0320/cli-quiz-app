@@ -24,4 +24,9 @@ ScoreGrade100%🏆 Perfect Score! Legend!80%+🥇 Excellent!60%+🥈 Good Job!40
 🛠️ Requirements
 
 
-Python 3.x
+Python 3.x 
+# CLI Quiz App
+
+## Output Screenshot
+
+![Quiz App](screenshot.png)
